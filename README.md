@@ -19,7 +19,7 @@ UEFI
 
 ## **how to install**
 
-1. Grab an empty 2 TB maximum USB drive, CD, or any other storage format.
+1. Grab an empty USB drive, CD, or any other storage format. (limit 2 TB maximum)
 2. Format the storage to Fat32.
 3. Make a folder titled "EFI". Inside that folder make another one titled "BOOT".
 4. Download the file "BOOTX64.EFI" from this repository, and put it inside the BOOT folder.
